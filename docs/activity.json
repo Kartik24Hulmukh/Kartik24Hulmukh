@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T03:05:50Z",
+  "generated_at": "2026-12-05T10:36:51Z",
   "source": "GitHub public repository API; last pushed is not impact or adoption",
   "repositories": [
     {
-      "name": "AccessDoc",
-      "pushed_at": "2026-11-24T11:14:36Z",
+      "name": "project-xray",
+      "pushed_at": "2026-12-05T00:32:19Z",
       "language": "Python"
     },
     {
-      "name": "project-xray",
-      "pushed_at": "2026-11-21T00:33:01Z",
+      "name": "AccessDoc",
+      "pushed_at": "2026-11-24T11:14:36Z",
       "language": "Python"
     },
     {
