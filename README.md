@@ -16,28 +16,35 @@ My current focus is **verification infrastructure for AI-written work**, **human
 
 ### Selected work
 
-**01 / [jittest](https://github.com/Kartik24Hulmukh/jittest)** — A test is a claim. Run it both ways.
+**01 / [gaia-dr4-rv-vet](https://github.com/Kartik24Hulmukh/gaia-dr4-rv-vet)** — Check the orbit against its own speeds.
+
+Zero-signup verifier, Python CLI, and ESA CDN Parquet shard locator auditing 346 short-period Gaia DR4 substellar orbits against 890 real epoch RVs and native `TI_8D` correlated covariance (`24/346` point-estimate flags; `11/24 ≥5σ` sampled, `7/24 <3σ`). **Optimizer upper bounds, not global MCMC; immutable Zenodo audit trail `v0.1.0`–`v0.1.3`.**
+
+`Python` · `DuckDB` · `Parquet` · `JavaScript`  
+[Try the live verifier →](https://gaia-dr4-rv-vet.vercel.app) &nbsp; · &nbsp; [Read the self-audit changelog →](https://github.com/Kartik24Hulmukh/gaia-dr4-rv-vet/blob/main/CHANGELOG.md) &nbsp; · &nbsp; [DOI 10.5281/zenodo.25400847](https://doi.org/10.5281/zenodo.25400847)
+
+**02 / [jittest](https://github.com/Kartik24Hulmukh/jittest)** — A test is a claim. Run it both ways.
 
 Advisory differential test execution for agent-authored pull requests. Compares base and head revisions and emits Ed25519-signed receipts that can be independently re-verified. Inconclusive evidence stays inconclusive.
 
 `Python` · `CI` · `Ed25519`  
 [Inspect the evidence report →](https://github.com/Kartik24Hulmukh/jittest/blob/main/docs/evidence/layer1/REPORT.md)
 
-**02 / [Axiom-Grid](https://github.com/Kartik24Hulmukh/Axiom-Grid)** — An agent that waits for your say-so.
+**03 / [Axiom-Grid](https://github.com/Kartik24Hulmukh/Axiom-Grid)** — An agent that waits for your say-so.
 
 A local-first desktop copilot in development, exploring ghost-typing around **propose → approve → execute → verify**. Document automation and signed action records, with human approval as part of the operating model. **Readiness varies by component; focused-runtime production NO-GO gates remain.**
 
 `Rust` · `Python` · `Tauri`  
 [Read the current work and launch boundaries →](https://github.com/Kartik24Hulmukh/Axiom-Grid)
 
-**03 / [AccessDoc](https://github.com/Kartik24Hulmukh/AccessDoc)** — Findings, packaged for inspection.
+**04 / [AccessDoc](https://github.com/Kartik24Hulmukh/AccessDoc)** — Findings, packaged for inspection.
 
 Turns axe-core output into tamper-evident accessibility evidence: reports, OpenACR, SARIF, VPAT drafts and in-toto attestations. Beta / hardening candidate. Documents what the scan found; **does not claim WCAG conformance**. Sigstore signing is opt-in.
 
 `Python` · `axe-core` · `in-toto`  
 [Explore the bundle and verification workflow →](https://github.com/Kartik24Hulmukh/AccessDoc#readme)
 
-**04 / [Project X-Ray](https://github.com/Kartik24Hulmukh/project-xray)** — Keep the source. Keep the human.
+**05 / [Project X-Ray](https://github.com/Kartik24Hulmukh/project-xray)** — Keep the source. Keep the human.
 
 Source-linked public-infrastructure claims for human investigation. Supports review; **does not determine corruption**. A controlled synthetic preview, not production authorization. Preview evidence is not a finding about a real person or organization.
 
