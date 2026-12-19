@@ -18,7 +18,7 @@ My current focus is **verification infrastructure for AI-written work**, **human
 
 **01 / [gaia-dr4-rv-vet](https://github.com/Kartik24Hulmukh/gaia-dr4-rv-vet)** — Check the orbit against its own speeds.
 
-Zero-signup verifier, Python CLI, and ESA CDN Parquet shard locator auditing 346 short-period Gaia DR4 substellar orbits against 890 real epoch RVs and native `TI_8D` correlated covariance (`24/346` point-estimate flags; `11/24 ≥5σ` sampled, `7/24 <3σ`). **Optimizer upper bounds, not global MCMC; immutable Zenodo audit trail `v0.1.0`–`v0.1.3`.**
+Zero-signup verifier, Python CLI, and ESA CDN Parquet shard locator auditing 346 short-period Gaia DR4 substellar orbits (`13,456` summary transits; `890/893` valid epoch RVs on the `24` flagged stars) and native `TI_8D` correlated covariance (`24/346` point-estimate flags; `11/24 ≥5σ` sampled, `7/24 <3σ`). **Optimizer upper bounds, not global MCMC; immutable Zenodo audit trail `v0.1.0`–`v0.1.4`.**
 
 `Python` · `DuckDB` · `Parquet` · `JavaScript`  
 [Try the live verifier →](https://gaia-dr4-rv-vet.vercel.app) &nbsp; · &nbsp; [Read the self-audit changelog →](https://github.com/Kartik24Hulmukh/gaia-dr4-rv-vet/blob/main/CHANGELOG.md) &nbsp; · &nbsp; [DOI 10.5281/zenodo.25400847](https://doi.org/10.5281/zenodo.25400847)
@@ -63,8 +63,8 @@ Source-linked public-infrastructure claims for human investigation. Supports rev
 <summary><b>More on the workbench</b></summary>
 
 - [Simultaneity Index](https://github.com/Kartik24Hulmukh/frontier-oss-ideas) — evidence-linked crowding intelligence for builders and agents.
-- [LedgerMatch](https://github.com/Kartik24Hulmukh/Ledgermatch) — review-first reconciliation that keeps ambiguous allocations visible.
-- [RGIT Rozgar](https://github.com/Kartik24Hulmukh/unified-experience) — a campus resource platform for people nearby.
+- **LedgerMatch** *(private repo)* — review-first reconciliation that keeps ambiguous allocations visible.
+- **RGIT Rozgar** *(private repo)* — a campus resource platform for people nearby.
 
 </details>
 
