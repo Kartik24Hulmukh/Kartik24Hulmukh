@@ -10,7 +10,7 @@ I’m Kartik Hulmukh, a Computer Engineering student in Mumbai. I build tools th
 
 My current focus is **verification infrastructure for AI-written work**, **human-gated desktop agents**, and **source-linked systems**. The common thread: useful software with a way to inspect its results.
 
-[**Explore the portfolio ↗**](https://kartik24hulmukh.github.io/) &nbsp; · &nbsp; [GitHub](https://github.com/Kartik24Hulmukh) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/kartik-hulmukh-74081236a/) &nbsp; · &nbsp; [Email](mailto:kartikhulmukh24@gmail.com)
+[**Explore the portfolio ↗**](https://kartik24hulmukh.github.io/) &nbsp; · &nbsp; [GitHub](https://github.com/Kartik24Hulmukh) &nbsp; · &nbsp; [ORCID](https://orcid.org/0009-0005-8991-2245) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/kartik-hulmukh-74081236a/) &nbsp; · &nbsp; [Email](mailto:kartikhulmukh24@gmail.com)
 
 ---
 
@@ -18,7 +18,7 @@ My current focus is **verification infrastructure for AI-written work**, **human
 
 **01 / [gaia-dr4-rv-vet](https://github.com/Kartik24Hulmukh/gaia-dr4-rv-vet)** — Check the orbit against its own speeds.
 
-Zero-signup verifier, Python CLI, and ESA CDN Parquet shard locator auditing 346 short-period Gaia DR4 substellar orbits (`13,456` summary transits; `890/893` valid epoch RVs on the `24` flagged stars) and native `TI_8D` correlated covariance (`24/346` point-estimate flags; `11/24 ≥5σ` sampled, `7/24 <3σ`). **Optimizer upper bounds, not global MCMC; immutable Zenodo audit trail `v0.1.0`–`v0.1.4`.**
+Zero-signup verifier, Python CLI, and ESA CDN Parquet shard locator auditing 346 short-period Gaia DR4 substellar orbits (`13,456` summary transits; `890/893` valid epoch RVs on the `24` flagged stars) and native `TI_8D` correlated covariance (`24/346` point-estimate flags; `11/24 ≥5σ` sampled, `7/24 <3σ`). **Optimizer upper bounds, not global MCMC; immutable Zenodo audit trail `v0.1.0`–`v0.1.8`.**
 
 `Python` · `DuckDB` · `Parquet` · `JavaScript`  
 [Try the live verifier →](https://gaia-dr4-rv-vet.vercel.app) &nbsp; · &nbsp; [Read the self-audit changelog →](https://github.com/Kartik24Hulmukh/gaia-dr4-rv-vet/blob/main/CHANGELOG.md) &nbsp; · &nbsp; [DOI 10.5281/zenodo.25400847](https://doi.org/10.5281/zenodo.25400847)
