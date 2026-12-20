@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-20T07:58:41Z",
+  "generated_at": "2026-12-20T19:57:19Z",
   "source": "GitHub public repository API; last pushed is not impact or adoption",
   "repositories": [
+    {
+      "name": "gaia-dr4-rv-vet",
+      "pushed_at": "2026-12-20T16:11:54Z",
+      "language": "Python"
+    },
     {
       "name": "jittest",
       "pushed_at": "2026-12-20T04:41:54Z",

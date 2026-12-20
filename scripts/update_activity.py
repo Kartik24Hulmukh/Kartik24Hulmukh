@@ -2,7 +2,7 @@
 """Update a narrow public-repository snapshot. Fail without changing files on error."""
 import datetime,json,os,pathlib,urllib.request,html,re
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-NAMES=('jittest','Axiom-Grid','AccessDoc','project-xray')
+NAMES=('gaia-dr4-rv-vet','jittest','Axiom-Grid','AccessDoc','project-xray')
 headers={'Accept':'application/vnd.github+json','User-Agent':'kartik-portfolio-snapshot','X-GitHub-Api-Version':'2022-11-28'}
 if os.environ.get('GH_TOKEN'):headers['Authorization']='Bearer '+os.environ['GH_TOKEN']
 rows=[]
@@ -35,4 +35,4 @@ site=re.sub(r'(<div[^>]*id="repo-snapshot"[^>]*>).*?(</div>)',lambda m:m[1]+stat
 (ROOT/'docs/activity.json').write_text(json.dumps(snapshot,indent=2)+'\n')
 readme_path.write_text(updated)
 site_path.write_text(site)
-print('Updated four allowlisted public repositories. No stars, followers, or invented counters.')
+print('Updated five allowlisted public repositories. No stars, followers, or invented counters.')

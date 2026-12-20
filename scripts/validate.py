@@ -23,8 +23,8 @@ for a in p.srcs:
 assert 'data-to=' not in s and 'id="loader"' not in s
 assert 'SNAPSHOT:' not in s
 for asset in ['hero-dark.svg','hero-light.svg']:assert (R/'assets'/asset).exists()
-snapshot=json.loads((D/'activity.json').read_text());assert len(snapshot['repositories'])==4
-assert {x['name'] for x in snapshot['repositories']}=={'jittest','Axiom-Grid','AccessDoc','project-xray'}
+snapshot=json.loads((D/'activity.json').read_text());assert len(snapshot['repositories'])==5
+assert {x['name'] for x in snapshot['repositories']}=={'gaia-dr4-rv-vet','jittest','Axiom-Grid','AccessDoc','project-xray'}
 for row in snapshot['repositories']:
  assert re.fullmatch(r'\d{4}-\d{2}-\d{2}T.*',row['pushed_at'])
  assert row['name'] in s and row['pushed_at'][:10] in s
