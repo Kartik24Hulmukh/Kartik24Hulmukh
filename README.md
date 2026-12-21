@@ -50,13 +50,13 @@ Zero-signup web verifier, Python CLI, and exact ESA CDN Parquet shard locator ac
 <!-- ACTIVITY:START -->
 | Repository | Last pushed (UTC) |
 | :-- | :-- |
-| [gaia-dr4-rv-vet](https://github.com/Kartik24Hulmukh/gaia-dr4-rv-vet) | 2026-12-20 |
 | [jittest](https://github.com/Kartik24Hulmukh/jittest) | 2026-12-20 |
+| [gaia-dr4-rv-vet](https://github.com/Kartik24Hulmukh/gaia-dr4-rv-vet) | 2026-12-20 |
 | [project-xray](https://github.com/Kartik24Hulmukh/project-xray) | 2026-12-12 |
 | [AccessDoc](https://github.com/Kartik24Hulmukh/AccessDoc) | 2026-11-24 |
 | [Axiom-Grid](https://github.com/Kartik24Hulmukh/Axiom-Grid) | 2026-11-07 |
 
-<sub>Public repository metadata checked 2026-12-20. Push dates are not adoption or impact metrics.</sub>
+<sub>Public repository metadata checked 2026-12-21. Push dates are not adoption or impact metrics.</sub>
 <!-- ACTIVITY:END -->
 
 ---
